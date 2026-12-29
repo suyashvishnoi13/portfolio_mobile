@@ -11,4 +11,6 @@ Replace public/resumes/sde-resume.pdf or public/resumes/aiml-resume.pdf and rede
 
 The Let's Talk button opens the existing contact room with email, phone, LinkedIn and resume links. No persistent contact card remains.
 
-Mobile: swipe vertically to walk, horizontally to look, or use the Back/Walk buttons. Tap doors or the navigation. Mobile panels scroll independently. Mobile rendering uses a capped pixel ratio.
+## Update project exhibits
+
+Edit `app/projects.js` to update project cards and detailed exhibits together. The data contains the repository name, optional live/preview link, optional video link, technology stack and key features. The latest gallery features MetroGo Studio, ClearCount, WinterRescue AI, Desi-Scribe, Deepfake Image and Video Detection, Code Clone Detection, TrafficVision AI and three earlier projects.
